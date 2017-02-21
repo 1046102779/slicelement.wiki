@@ -11,9 +11,10 @@ const (
 
 ## FUNCTIONS
 
-func Contains(data interface{}, element interface{}, tag string) (isExist bool, err error)
-    public method，the data whether exists element
+ public method，the data whether exists element
 
+`func Contains(data interface{}, element interface{}, tag string) (isExist bool, err error)`
+    
 ## TYPES
 
 type Contain struct{}
