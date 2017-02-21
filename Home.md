@@ -1,20 +1,19 @@
-PACKAGE DOCUMENTATION
+# PACKAGE DOCUMENTATION
 
-package slicelement
-    import "."
+## package slicelement
 
 
-CONSTANTS
+## CONSTANTS
 
 const (
     EPSINON float64 = 0.00001
 )
 
-FUNCTIONS
+## FUNCTIONS
 
 func Contains(data interface{}, element interface{}, tag string) (isExist bool, err error)
     public method，the data whether exists element
 
-TYPES
+## TYPES
 
 type Contain struct{}
